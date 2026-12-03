@@ -158,6 +158,10 @@
   </div>
   <div class="updates-scroll" tabindex="0">
     <article>
+      <time datetime="2026-12-03">Dec 3</time>
+      <p>The reference gateway is at v2.0.0. Tool responses are now classified under the egress rule before they reach the agent; until this release they were not, which the error ledger records as #40. ContextBoundary has a conformance clause: what a second implementation must pass, what it must declare, and the one sentence it may claim. The claim ceiling below is unchanged.</p>
+    </article>
+    <article>
       <time datetime="2026-09-16">Sep 16</time>
       <p>The stack now states what it is. ContextOps and ContextBoundary are the specification; the reference gateway, Sthala and Griha are implementations that apply it. The canonical glossary and this homepage had disagreed for months — three projects in one place, four in the other — and two outside reviewers read the four. The definition is now recorded as data alongside the repository map and checked on every run, so the surfaces cannot drift apart again without the check failing.</p>
     </article>
@@ -280,7 +284,7 @@
         </div>
 
         <div class="proof-facts">
-          <div class="proof-fact"><b>22 / 22</b><span>conformance scenarios green</span></div>
+          <div class="proof-fact"><b>60 / 60</b><span>conformance scenarios green at v2.0.0</span></div>
           <div class="proof-fact"><b>R1–R6</b><span>AARM Core, CI-verified</span></div>
           <div class="proof-fact"><b>~10 min</b><span>from a clean clone</span></div>
         </div>
@@ -296,10 +300,10 @@
         <p class="eyebrow">Reference gateway</p>
         <h2>Run the proof from a clean clone.</h2>
       </div>
-      <p class="section-lede">Don't take it on trust. The reference gateway is open source. Clone it, install, set two throwaway environment variables, and run 22 conformance scenarios against a live local gateway — about ten minutes.</p>
+      <p class="section-lede">Don't take it on trust. The reference gateway is open source. Clone it, install, set two throwaway environment variables, and run the conformance suite against a live local gateway — about ten minutes.</p>
     </div>
     <div class="panel">
-      <p>The suite has 22 scenarios, zero expected-fail, and a green CI gate. Runtime enforcement uses deterministic code and compiled policy (OPA/WASM), never a model, and every audited gateway decision emits a sealed, tamper-evident Ed25519 receipt bound to a hash of the policy that produced it.</p>
+      <p>At v2.0.0 the suite has 60 scenarios, zero expected-fail, and a green CI gate. Runtime enforcement uses deterministic code and compiled policy (OPA/WASM), never a model, and every audited gateway decision emits a sealed, tamper-evident Ed25519 receipt bound to a hash of the policy that produced it.</p>
       <p>Two limits worth stating plainly. The gateway governs what passes through it: an agent that does not speak MCP, a direct API call that bypasses it, and side channels are outside its control — it is a control point, not a network perimeter. And determinism is a runtime property: policy authoring, capability registration and intent-envelope issuance sit upstream of the enforcement path, not inside it.</p>
       <p>Apache-2.0, open source, no account, no signup. AARM-aligned strict-determinism profile — all Core requirements (R1–R6) implemented and CI-verified; independent conformance review not yet undertaken.</p>
       <p><a href="https://github.com/kannanokannan/contextboundary-gw" target="_blank" rel="noopener">Read the reference gateway</a></p>
