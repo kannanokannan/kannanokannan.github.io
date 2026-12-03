@@ -172,7 +172,7 @@
     <div class="section-head">
       <div>
         <p class="eyebrow">The numbered ledger</p>
-        <h2>Thirty-seven, since 2026-08-14.</h2>
+        <h2>Forty-one, since 2026-08-14.</h2>
       </div>
       <p class="section-lede">Each entry names the date, what caught it, and the standing rule it produced where it produced one.</p>
     </div>
@@ -320,6 +320,18 @@
       <li>
         <span class="summary">#38 &middot; 2026-09-13 &middot; caught by Hanuman &middot; test your own gates</span>
         <p class="details">A prompt&rsquo;s report-back section asked for &ldquo;the four ok lines&rdquo;. The expected-output block in the same file showed two. The sentence had been carried forward from the previous prompt, where four was correct, and was never recounted against this one. Same family as #36: an assertion shipped without being checked against the artifacts it describes, that time in the gates, this time in the prose around them.</p>
+      </li>
+      <li>
+        <span class="summary">#39 &middot; 2026-12-01 &middot; caught by an external review of the specification &middot; a request never sets its own ceiling</span>
+        <p class="details">R4 compared a response&rsquo;s sensitivity with a ceiling read from the request&rsquo;s own <code>crossing_egress_tier</code>, so a caller could name a looser ceiling than policy allowed. The specification allowed it, and the gateway implemented the specification. Fixed in gateway v1.2.0: the ceiling comes from the identity&rsquo;s policy-bound endpoint, and a request can only tighten it. Regression scenario S-R4-05.</p>
+      </li>
+      <li>
+        <span class="summary">#40 &middot; 2026-12-03 &middot; caught by Hanuman, writing conformance tests for the live path &middot; test the path that ships</span>
+        <p class="details">The specification said responses are classified at the crossing. The gateway applied R4 only to egress actions submitted to <code>boundary/evaluate</code>; <code>tools/call</code> returned upstream responses unclassified. Every egress scenario used the evaluation endpoint, so the corpus was green while the live path was ungoverned. Fixed in gateway v2.0.0, which classifies every tool response, results and errors alike, before release.</p>
+      </li>
+      <li>
+        <span class="summary">#41 &middot; 2026-12-03 &middot; caught by the specifying seat, in review before merge &middot; an error is content</span>
+        <p class="details">The ruling that specified #40&rsquo;s fix said upstream JSON-RPC errors &ldquo;carry no result&rdquo; and could pass through. <code>error.message</code> and <code>error.data</code> are upstream content and can carry Tier I data. Corrected before merge: errors are classified like results.</p>
       </li>
     </ul>
   </section>

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-03
+
+- Updated the live scenario counts on the homepage and consulting page to 60 green at gateway v2.0.0; dated news remains unchanged.
+- Extended the error ledger with #39–#41 and updated its heading to forty-one.
+- Added the v2.0.0 release and G3 conformance-clause news item without changing the claim ceiling.
+
 ## 2026-08-31
 
 - Added the five standards constraint statements to `consulting.html`, matching `index.html` and `ai-governance.html`.
