@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-04
+
+- Added the ContextBoundary 1.0.0 release news item. The claim ceiling is unchanged.
+
 ## 2026-12-03
 
 - Updated the live scenario counts on the homepage and consulting page to 60 green at gateway v2.0.0; dated news remains unchanged.
