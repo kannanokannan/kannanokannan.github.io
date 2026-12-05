@@ -2,6 +2,7 @@
 
 ## 2026-12-05
 
+- Gateway v2.1.0 news item; error ledger #43 (the router forwarded what it did not govern) and #44 (the fix brief left raw-byte and non-POST paths open); heading updated to forty-four.
 - Error ledger #42 (a gate that specified `npm ci` for a repository with no lockfile); heading updated to forty-two.
 
 ## 2026-12-04

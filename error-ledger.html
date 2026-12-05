@@ -172,7 +172,7 @@
     <div class="section-head">
       <div>
         <p class="eyebrow">The numbered ledger</p>
-        <h2>Forty-two, since 2026-08-14.</h2>
+        <h2>Forty-four, since 2026-08-14.</h2>
       </div>
       <p class="section-lede">Each entry names the date, what caught it, and the standing rule it produced where it produced one.</p>
     </div>
@@ -336,6 +336,14 @@
       <li>
         <span class="summary">#42 &middot; 2026-12-04 &middot; caught by Hanuman, at run time &middot; test your own gates</span>
         <p class="details">A gate battery for <code>context-stack-mcp</code> specified <code>npm ci</code>. The repository has no lockfile and no npm dependencies, so the command cannot run there. Same family as #4. Hanuman ran the tests directly and reported the defect instead of changing the repository.</p>
+      </li>
+      <li>
+        <span class="summary">#43 &middot; 2026-12-05 &middot; caught by the specifying seat, preparing the AARM refresh &middot; closed by default includes the router</span>
+        <p class="details">The specification says the boundary is closed by default. The gateway&rsquo;s router evaluated only tool calls and discovery and forwarded everything else: JSON-RPC batches, resources, prompts and any other method. Every scenario sent a governed method, so the corpus never saw the router. Fixed in gateway v2.1.0, which refuses what it does not govern.</p>
+      </li>
+      <li>
+        <span class="summary">#44 &middot; 2026-12-05 &middot; caught by the specifying seat, in review before merge &middot; forward what you evaluated</span>
+        <p class="details">The brief that specified #43&rsquo;s fix left two paths open: pass-through requests were forwarded as raw bytes, which another JSON parser could read differently, and non-POST requests were still proxied with a body. Corrected before merge: the gateway forwards the message it parsed, and only <code>POST</code> and <code>DELETE</code> reach the upstream.</p>
       </li>
     </ul>
   </section>
