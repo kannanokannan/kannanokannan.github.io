@@ -172,7 +172,7 @@
     <div class="section-head">
       <div>
         <p class="eyebrow">The numbered ledger</p>
-        <h2>Forty-one, since 2026-08-14.</h2>
+        <h2>Forty-two, since 2026-08-14.</h2>
       </div>
       <p class="section-lede">Each entry names the date, what caught it, and the standing rule it produced where it produced one.</p>
     </div>
@@ -332,6 +332,10 @@
       <li>
         <span class="summary">#41 &middot; 2026-12-03 &middot; caught by the specifying seat, in review before merge &middot; an error is content</span>
         <p class="details">The ruling that specified #40&rsquo;s fix said upstream JSON-RPC errors &ldquo;carry no result&rdquo; and could pass through. <code>error.message</code> and <code>error.data</code> are upstream content and can carry Tier I data. Corrected before merge: errors are classified like results.</p>
+      </li>
+      <li>
+        <span class="summary">#42 &middot; 2026-12-04 &middot; caught by Hanuman, at run time &middot; test your own gates</span>
+        <p class="details">A gate battery for <code>context-stack-mcp</code> specified <code>npm ci</code>. The repository has no lockfile and no npm dependencies, so the command cannot run there. Same family as #4. Hanuman ran the tests directly and reported the defect instead of changing the repository.</p>
       </li>
     </ul>
   </section>

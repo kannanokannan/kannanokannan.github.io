@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-05
+
+- Error ledger #42 (a gate that specified `npm ci` for a repository with no lockfile); heading updated to forty-two.
+
 ## 2026-12-04
 
 - Added the ContextBoundary 1.0.0 release news item. The claim ceiling is unchanged.
